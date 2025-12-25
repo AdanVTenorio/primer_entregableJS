@@ -4,7 +4,8 @@ let ingresosTotales = 0; // Mi ingreso total
 let gastosTotales = 0; // Mis gastos
 const ahorroPorcentaje = 0.20; // Mi meta  de ahorro mensualmente seria del 20%
 const listaGastos = []; // Array para almacenar mis gastos
-
+console.log("*****Control de Finanzas Personales*****");
+console.log("===GASTOS===")
 /* Funciones*/
 
 //solicita ingresar el ingreso mensual 
@@ -20,7 +21,7 @@ function calcularSaldo(ingresos, gastos) {
 
 /*va mostrando resultados por consola*/
 function mostrarResumen(saldo, meta) {
-    console.log("Resumen Total");
+    console.log("===RESUMEN TOTAL===");
     console.log("Ingresos totales: $" + ingresosTotales);
     console.log("Gastos totales: $" + gastosTotales);
     console.log("Saldo restante: $" + saldo);
@@ -62,7 +63,7 @@ let saldoFinal = calcularSaldo(ingresosTotales, gastosTotales);
 mostrarResumen(saldoFinal, metaAhorro);
 
 /* se muestra la meta de ahorro en consola */
-console.log("Meta de Ahorro");
+console.log("===META DE AHORRO===");
 console.log("Lograste tu meta de ahorro de:  " + metaAhorro);
 
 
