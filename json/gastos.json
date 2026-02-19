@@ -4,15 +4,15 @@
         "monto": 3000
     },
     {
-        "nombre": "Internet",
+        "nombre": "Internet y Tv Cable",
         "monto": 580
     },
     {
-        "nombre": "Luz",
+        "nombre": "Energia Electrica",
         "monto": 379
     },
     {
-        "nombre": "Supermercado",
+        "nombre": "Servicio de Agua",
         "monto": 5000
     }
 ]

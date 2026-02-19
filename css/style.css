@@ -28,7 +28,7 @@ input {
 }
 
 button {
-    width: 600px;
+    width: 400px;
     margin: 5px 0;
     padding: 8px;
 
@@ -39,6 +39,7 @@ button {
 }
 
 button {
+    margin-inline: 100px;
     background-color: red;
     color: white;
     border: none;
