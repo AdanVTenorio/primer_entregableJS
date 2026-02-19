@@ -1,0 +1,18 @@
+[
+    {
+        "nombre": "Renta",
+        "monto": 3000
+    },
+    {
+        "nombre": "Internet",
+        "monto": 580
+    },
+    {
+        "nombre": "Luz",
+        "monto": 379
+    },
+    {
+        "nombre": "Supermercado",
+        "monto": 5000
+    }
+]

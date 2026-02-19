@@ -5,14 +5,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/style.css">
-    <title>Primer Entregable JavaScript</title>
-    <script defer src="./js/main.js"></script>
+    <title>Control de Finanzas Personales</title>
+
 </head>
 
 <body>
     <h1>Control de Finanzas Personales</h1>
-    <p>Debido a que soy muy organizado en mis fnanzas, quiero crear un sistema que me ayude
-        a llevar un control de mis ingresos, mis gastos y mis ahorros</p>
+    <p>Controla tus finanzas! Controla tu futuro!.</p>
+
+    <!-- INGRESOS -->
+    <section>
+        <h2>Ingreso mensual</h2>
+        <input type="number" id="ingreso" placeholder="Ingresa tu ingreso">
+        <button id="btnIngreso">Guardar ingreso</button>
+
+    </section>
+    <section>
+        <h2>Gastos Fijos Mensuales</h2>
+        <button id="btnCargarGastos">Cargar gastos frecuentes</button>
+    </section>
+
+    <!-- GASTOS -->
+    <section>
+        <h2>Registrar gasto</h2>
+        <input type="text" id="nombreGasto" placeholder="Descripción del gasto">
+        <input type="number" id="montoGasto" placeholder="Monto">
+        <button id="btnAgregar">Agregar gasto</button>
+    </section>
+
+    <!-- LISTA -->
+    <section>
+        <h2>Lista de gastos</h2>
+        <ul id="listaGastos"></ul>
+    </section>
+
+    <!-- RESUMEN -->
+    <section>
+        <h2>Resumen financiero</h2>
+        <p id="resumen"></p>
+        <button id="btnLimpiar">Eliminar datos</button>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/main.js"></script>
 </body>
 
 </html>

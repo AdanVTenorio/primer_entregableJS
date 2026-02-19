@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+h1,
+h2 {
+    text-align: center;
+}
+
+.control {
+    text-align: center;
+}
+
+section {
+    background: white;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 600px;
+    border-radius: 5px;
+}
+
+input {
+    width: 580px;
+    margin: 5px 0;
+    padding: 8px;
+}
+
+button {
+    width: 600px;
+    margin: 5px 0;
+    padding: 8px;
+
+}
+
+.btnLimpiar {
+    margin-left: 27%;
+}
+
+button {
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5PX;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #7f7e7c;
+}
